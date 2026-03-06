@@ -1,0 +1,5 @@
+{
+  "name": "QuantumLeap",
+  "description": "An interactive educational platform for visualizing and learning quantum computing concepts, from Qubits to Algorithms, powered by Gemini AI.",
+  "requestFramePermissions": []
+}
